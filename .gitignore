@@ -1,0 +1,7 @@
+venv/
+*.exe
+*.o
+*.a
+*.csv
+*.png
+__pycache__/
